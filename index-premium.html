@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Matrix Clock</title>
+<link rel="stylesheet" href="css/premium-style.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div class="matrix-bg" id="matrixBg"></div>
+<div class="scanlines"></div>
+
+<div class="controls">
+  <button class="control-btn" id="themeBtn" title="Change Theme">
+    <div class="icon-theme"></div>
+  </button>
+  <button class="control-btn" id="soundBtn" title="Toggle Sound">
+    <div class="icon-sound"></div>
+  </button>
+  <button class="control-btn" id="fullscreenBtn" title="Fullscreen">
+    <div class="icon-fullscreen"></div>
+  </button>
+</div>
+
+<div class="time-container">
+  <div class="time" id="time" data-hours="" data-minutes="" data-seconds="">
+    <div class="digit-group">
+      <div class="digit">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <div class="digit">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <div class="separator">:</div>
+    </div>
+    
+    <div class="digit-group">
+      <div class="digit">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <div class="digit">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <div class="separator">:</div>
+    </div>
+    
+    <div class="digit-group">
+      <div class="digit">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+      <div class="digit">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="date-display" id="dateDisplay"></div>
+  <div class="timezone-display" id="timezoneDisplay"></div>
+</div>
+
+<div class="theme-selector" id="themeSelector">
+  <div class="theme-option" data-theme="matrix">Matrix</div>
+  <div class="theme-option" data-theme="cyber">Cyber</div>
+  <div class="theme-option" data-theme="neon">Neon</div>
+  <div class="theme-option" data-theme="hologram">Hologram</div>
+</div>
+
+<script src="js/premium-script.js"></script>
+</body>
+</html>
